@@ -1,0 +1,93 @@
+/* 全局背景 */
+page { background-color: #f7f8fa; }
+.container { display: flex; flex-direction: column; min-height: 100vh; }
+
+/* 吸顶头 */
+.sticky-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  padding-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+.header-row { padding: 30px 30px 10px; display: flex; justify-content: space-between; align-items: center; }
+.header-title { font-size: 40px; font-weight: 800; color: #333; }
+.update-time { font-size: 22px; color: #999; margin-top: 8px; display: block; font-weight: normal;}
+.reset-btn { padding: 10px 24px; background: #f0f0f0; color: #666; border-radius: 30px; font-size: 28px; font-weight: bold; }
+
+/* 搜索框 */
+.search-box { margin: 10px 30px 0; position: relative; display: flex; align-items: center; }
+.search-input { background: #f2f3f5; width: 100%; height: 80px; border-radius: 16px; padding: 0 80px 0 30px; font-size: 30px; color: #333; }
+.search-clear { position: absolute; right: 0; top: 0; height: 80px; width: 80px; display: flex; align-items: center; justify-content: center; font-size: 40px; color: #999; z-index: 10; }
+
+/* 内容区域 */
+.content-body { padding: 20px; padding-top: 10px; }
+.section-title { font-size: 34px; font-weight: bold; margin: 30px 10px 20px; color: #222; border-left: 8px solid #ffcc00; padding-left: 16px; }
+.section-subtitle { font-size: 28px; color: #888; margin: 20px 10px 10px; font-weight: 600; }
+
+/* 按钮组 */
+.rarity-group { display: flex; gap: 20px; padding: 0 10px; margin-bottom: 30px; }
+.rarity-btn { 
+  flex: 1; height: 80px; display: flex; align-items: center; justify-content: center; 
+  background: #fff; border: 2px solid #eee; border-radius: 16px; font-size: 32px; font-weight: bold; color: #666; 
+  &.active { background: #333; color: #ffcc00; border-color: #333; }
+}
+
+.tag-section { margin-bottom: 20px; background: #fff; padding: 10px; border-radius: 20px; }
+.tags-row { display: flex; flex-wrap: wrap; gap: 16px; padding: 10px; }
+.tag-btn { 
+  padding: 20px 30px; background: #f2f3f5; border-radius: 12px; font-size: 30px; color: #444; font-weight: 500; border: 2px solid transparent;
+  &.active { background: #fff8d6; color: #000; border-color: #ffcc00; font-weight: bold; }
+}
+
+/* 结果列表 */
+.result-header { margin: 40px 20px 20px; font-size: 30px; color: #999; text-align: center; }
+
+.weapon-card {
+  background: #fff; 
+  padding: 20px; 
+  margin-bottom: 24px; 
+  border-radius: 24px; 
+  box-shadow: 0 4px 16px rgba(0,0,0,0.03); 
+  border-left: 10px solid #ddd;
+  
+  /* [Flex布局] 开启左图右文 */
+  display: flex; 
+  align-items: flex-start;
+
+  /* 星级颜色 */
+  &.rank-6 { border-left-color: #ff6600; }
+  &.rank-5 { border-left-color: #ffcc00; }
+  &.rank-4 { border-left-color: #a066ff; }
+  &.rank-3 { border-left-color: #0099ff; }
+}
+
+/* 左侧图片容器 */
+.card-left {
+  width: 140px; 
+  height: 140px; 
+  margin-right: 20px; 
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #f8f8f8; border-radius: 16px;
+}
+.weapon-img { width: 100%; height: 100%; border-radius: 16px; }
+.img-placeholder { color: #ccc; font-size: 24px; }
+
+/* 右侧文字容器 */
+.card-right {
+  flex: 1;
+  display: flex; flex-direction: column;
+}
+
+.card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.weapon-name { font-size: 36px; font-weight: 800; color: #333; }
+.weapon-rarity { font-size: 28px; color: #ffcc00; letter-spacing: 2px; }
+
+.card-tags { display: flex; flex-wrap: wrap; gap: 12px; }
+.mini-tag { 
+  font-size: 26px; background: #f7f8fa; padding: 8px 16px; border-radius: 8px; color: #666; 
+  &.highlight { background: #333; color: #ffcc00; }
+}
+
+.empty-tip { text-align: center; color: #ccc; font-size: 32px; margin-top: 50px; }
+.footer-info { padding: 60px 30px 80px; display: flex; flex-direction: column; align-items: center; opacity: 0.6; }
+.footer-text { font-size: 24px; color: #ccc; margin-bottom: 12px; }
